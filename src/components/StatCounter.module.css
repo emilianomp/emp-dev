@@ -1,0 +1,25 @@
+.stat {
+  background: var(--mist);
+  border-radius: var(--r-md);
+  padding: var(--sp-3) var(--sp-2);
+  text-align: center;
+  transition: background var(--dur-fast) ease;
+}
+.stat:hover { background: rgba(255,255,255,0.09); }
+
+.number {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 1.65rem;
+  font-weight: 700;
+  color: var(--sky);
+  line-height: 1.2;
+}
+
+.label {
+  display: block;
+  font-size: var(--text-xs);
+  color: rgba(255,255,255,0.38);
+  margin-top: var(--sp-1);
+  letter-spacing: 0.5px;
+}

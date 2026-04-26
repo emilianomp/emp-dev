@@ -1,0 +1,392 @@
+{
+  "meta": {
+    "siteTitle": "Emiliano Mendoza Peña · Desarrollador Frontend",
+    "siteDescription": "Desarrollador Frontend con más de 15 años construyendo interfaces web de alto rendimiento. React, Next.js, UX/UI. Buenos Aires.",
+    "siteUrl": "https://emilianomp.dev",
+    "locale": "es"
+  },
+  "person": {
+    "name": "Emiliano Mendoza Peña",
+    "initials": "EMP",
+    "title": "Desarrollador Frontend",
+    "tagline": "Interfaces que conectan y convierten.",
+    "heroLines": [
+      "Interfaces que",
+      "conectan y",
+      "convierten."
+    ],
+    "bio": "Desarrollador Frontend con más de 15 años de experiencia construyendo interfaces web de alto rendimiento. Especializado en React, Next.js y ecosistemas JavaScript modernos, con una sólida base en UX/UI y diseño visual. Colaboré con agencias en Argentina y España, liderando proyectos que combinan excelencia técnica con experiencia de usuario de calidad.",
+    "quote": "El buen código es como el buen diseño: invisible para el usuario, esencial para el resultado.",
+    "location": "Buenos Aires, Argentina",
+    "availability": "Disponible para freelance, tiempo completo y consultoría",
+    "email": "developer2030emp@gmail.com",
+    "linkedin": "https://linkedin.com/in/emilianomp",
+    "github": "https://github.com/emilianomp",
+    "website": "https://emilianomp.dev"
+  },
+  "stats": [
+    {
+      "id": "exp",
+      "value": 15,
+      "suffix": "+",
+      "label": "Años exp."
+    },
+    {
+      "id": "countries",
+      "value": 3,
+      "suffix": "",
+      "label": "Países"
+    },
+    {
+      "id": "projects",
+      "value": 60,
+      "suffix": "+",
+      "label": "Proyectos"
+    }
+  ],
+  "featuredTags": [
+    "React",
+    "Next.js",
+    "Vue.js",
+    "Tailwind",
+    "Node.js",
+    "Figma",
+    "WordPress",
+    "Docker"
+  ],
+  "skills": [
+    {
+      "id": "frontend",
+      "category": "Frontend",
+      "items": [
+        "HTML5 + CSS3 + SASS",
+        "JavaScript ES6+",
+        "React + Hooks",
+        "Next.js",
+        "Vue.js + Quasar",
+        "Bootstrap + Tailwind CSS"
+      ]
+    },
+    {
+      "id": "design",
+      "category": "Diseño & UX",
+      "items": [
+        "Figma",
+        "Diseño UX/UI",
+        "Diseño Responsive",
+        "Accesibilidad Web (WCAG)",
+        "Design Thinking",
+        "Prototipado"
+      ]
+    },
+    {
+      "id": "backend",
+      "category": "Backend & CMS",
+      "items": [
+        "Node.js",
+        "PHP + MySQL",
+        "MongoDB",
+        "WordPress + Moodle",
+        "Docker",
+        "SEO Técnico"
+      ]
+    },
+    {
+      "id": "methods",
+      "category": "Métodos & Herramientas",
+      "items": [
+        "Git + Control de versiones",
+        "JIRA + Agile",
+        "Kanban",
+        "Modelo Canvas",
+        "Mentoría profesional",
+        "Liderazgo de equipos"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "id": "dex360",
+      "role": "Desarrollador Frontend",
+      "company": "DEX360",
+      "period": "Feb 2023 – Actualidad",
+      "location": "Buenos Aires, Argentina",
+      "current": true,
+      "description": "Desarrollo de sitios web optimizados para conversión. Implementación de interfaces responsive y accesibles alineadas con estándares WCAG. Mejora de performance y tiempos de carga en múltiples proyectos. Integración de funcionalidades avanzadas con JavaScript y PHP.",
+      "stack": [
+        "WordPress",
+        "JavaScript",
+        "PHP",
+        "CSS3"
+      ]
+    },
+    {
+      "id": "freelance",
+      "role": "Desarrollador Frontend — Freelancer",
+      "company": "Mendoza Peña Dev",
+      "period": "Feb 2017 – Actualidad",
+      "location": "Buenos Aires, Argentina",
+      "current": true,
+      "description": "Desarrollo end-to-end de aplicaciones web con React, Next.js y Vue.js. Soluciones con WordPress, PHP, MySQL y MongoDB. Optimización de performance, SEO técnico y accesibilidad. Gestión autónoma de proyectos y relación directa con clientes.",
+      "stack": [
+        "React",
+        "Next.js",
+        "Vue.js",
+        "MySQL",
+        "MongoDB"
+      ]
+    },
+    {
+      "id": "bcm",
+      "role": "Desarrollador Frontend",
+      "company": "BCM Agencia de Marketing B2B",
+      "period": "Ene 2021 – Feb 2022",
+      "location": "Barcelona, España",
+      "current": false,
+      "description": "Desarrollo frontend para agencia de marketing B2B. Estándares de accesibilidad y diseño responsive. Mejoras de SEO técnico para clientes internacionales.",
+      "stack": [
+        "WordPress",
+        "SASS",
+        "PHP",
+        "SEO"
+      ]
+    },
+    {
+      "id": "bienfenix",
+      "role": "Coordinador del Centro de Formación",
+      "company": "Bienfenix – Mentores",
+      "period": "Feb 2020 – Feb 2022",
+      "location": "Argentina",
+      "current": false,
+      "description": "Dirección y coordinación del Centro de Formación de Mentores. Participación en el diseño de sistemas innovadores de aprendizaje y metodologías de mentoría.",
+      "stack": [
+        "Liderazgo",
+        "Diseño educativo",
+        "Mentoría"
+      ]
+    },
+    {
+      "id": "intersoft",
+      "role": "Diseñador Web y de Impresión",
+      "company": "Intersoft SA",
+      "period": "Abr 2009 – Feb 2020",
+      "location": "Buenos Aires, Argentina",
+      "current": false,
+      "description": "11 años de diseño web y estrategia de marca. Desarrollo SEO y maquetación de interfaces web. Programación web con HTML5, CSS y JavaScript. Diseño de identidad visual.",
+      "stack": [
+        "HTML5",
+        "CSS",
+        "JavaScript",
+        "Branding"
+      ]
+    },
+    {
+      "id": "piropixel",
+      "role": "Desarrollador Frontend",
+      "company": "Piropixel Publicidad",
+      "period": "Feb 2012 – Nov 2016",
+      "location": "Madrid, España",
+      "current": false,
+      "description": "Diseño de interfaz y maquetación web para clientes del sector publicitario en España.",
+      "stack": [
+        "HTML5",
+        "CSS",
+        "jQuery"
+      ]
+    },
+    {
+      "id": "jrapid",
+      "role": "Desarrollador Frontend",
+      "company": "JRapid Corp",
+      "period": "Jun 2009 – Dic 2012",
+      "location": "Buenos Aires, Argentina",
+      "current": false,
+      "description": "Diseño de interfaz y maquetación web para clientes corporativos.",
+      "stack": [
+        "HTML5",
+        "CSS",
+        "jQuery"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "react-dashboard",
+      "type": "App Web · SaaS",
+      "title": "Dashboard React",
+      "description": "Aplicación de gestión construida con React y Next.js. Panel de control con autenticación JWT, gráficos en tiempo real y diseño completamente responsive.",
+      "stack": [
+        "React",
+        "Next.js",
+        "MongoDB"
+      ],
+      "url": "#",
+      "repo": "#",
+      "featured": true
+    },
+    {
+      "id": "woocommerce-store",
+      "type": "E-Commerce · WordPress",
+      "title": "Tienda WooCommerce",
+      "description": "Desarrollo completo de e-commerce con WooCommerce. Optimización de conversión y performance. Integración de pasarelas de pago.",
+      "stack": [
+        "WordPress",
+        "PHP",
+        "WooCommerce"
+      ],
+      "url": "#",
+      "repo": null,
+      "featured": true
+    },
+    {
+      "id": "conversion-landing",
+      "type": "Landing · UX/UI",
+      "title": "Landing de Conversión",
+      "description": "Landing page de alta conversión diseñada en Figma e implementada en Vue.js. Pruebas A/B y optimización de métricas.",
+      "stack": [
+        "Vue.js",
+        "Tailwind",
+        "Figma"
+      ],
+      "url": "#",
+      "repo": "#",
+      "featured": true
+    },
+    {
+      "id": "b2b-corporate",
+      "type": "Corporativo · B2B",
+      "title": "Sitio Corporativo B2B",
+      "description": "Sitio institucional para cliente de marketing B2B en Barcelona. SEO técnico avanzado, multilenguaje, accesibilidad WCAG.",
+      "stack": [
+        "WordPress",
+        "SASS",
+        "SEO"
+      ],
+      "url": "#",
+      "repo": null,
+      "featured": false
+    },
+    {
+      "id": "rest-api",
+      "type": "App Web · Node.js",
+      "title": "API REST + Frontend",
+      "description": "Aplicación full-stack con Node.js y React. API REST con autenticación JWT, base de datos MongoDB y despliegue con Docker.",
+      "stack": [
+        "Node.js",
+        "React",
+        "Docker"
+      ],
+      "url": "#",
+      "repo": "#",
+      "featured": false
+    },
+    {
+      "id": "design-system",
+      "type": "UX/UI · Figma",
+      "title": "Sistema de Diseño",
+      "description": "Sistema de diseño completo en Figma con componentes reutilizables, tokens de diseño y documentación completa para equipos de desarrollo.",
+      "stack": [
+        "Figma",
+        "Design Tokens"
+      ],
+      "url": "#",
+      "repo": null,
+      "featured": false
+    }
+  ],
+  "education": [
+    {
+      "id": "unlp-prof",
+      "degree": "Profesorado en Diseño en Comunicación Visual",
+      "institution": "Universidad Nacional de La Plata",
+      "year": "2021"
+    },
+    {
+      "id": "unlp-lic",
+      "degree": "Licenciado en Diseño en Comunicación Visual",
+      "institution": "Universidad Nacional de La Plata",
+      "year": "1995–2001"
+    },
+    {
+      "id": "mentor",
+      "degree": "Mentor Profesional Internacional (IPM)",
+      "institution": "Red Global de Mentores",
+      "year": "2020"
+    },
+    {
+      "id": "scalabl",
+      "degree": "Emprendedor Profesional",
+      "institution": "Scalabl Academy",
+      "year": "2018"
+    },
+    {
+      "id": "ods",
+      "degree": "Promotor Internacional ODS",
+      "institution": "Gobierno de la Provincia de Buenos Aires",
+      "year": "2018"
+    }
+  ],
+  "languages": [
+    {
+      "name": "Español",
+      "level": "Nativo"
+    },
+    {
+      "name": "Inglés",
+      "level": "Técnico (lectura)"
+    }
+  ],
+  "interests": [
+    "Fútbol y ciclismo de aventura",
+    "Pesca en el mar",
+    "Proyectos de triple impacto"
+  ],
+  "nav": [
+    {
+      "label": "Habilidades",
+      "href": "#skills"
+    },
+    {
+      "label": "Experiencia",
+      "href": "#experience"
+    },
+    {
+      "label": "Proyectos",
+      "href": "#projects"
+    },
+    {
+      "label": "Sobre mí",
+      "href": "#about"
+    }
+  ],
+  "ui": {
+    "navCta": "Contactar",
+    "heroBtn1": "Ver proyectos →",
+    "heroBtn2": "Contactarme",
+    "skillsLabel": "Stack técnico",
+    "skillsTitle": "Herramientas que domino",
+    "expLabel": "Trayectoria",
+    "expTitle": "Experiencia laboral",
+    "projLabel": "Portfolio",
+    "projTitle": "Proyectos destacados",
+    "projShowMore": "Ver {n} proyecto{s} más",
+    "projLive": "Ver ↗",
+    "projCode": "Código",
+    "aboutLabel": "Sobre mí",
+    "aboutTitle1": "Diseñador que programa.",
+    "aboutTitle2": "Desarrollador que diseña.",
+    "aboutBody1": "Con una Licenciatura en Diseño en Comunicación Visual de la UNLP y más de 15 años en desarrollo web, combino sensibilidad visual y profundidad técnica para construir interfaces que realmente funcionan.",
+    "aboutBody2": "Trabajé en Argentina y España con clientes de múltiples sectores, siempre buscando superar las expectativas técnicas y estéticas.",
+    "contactLabel": "Contacto",
+    "contactTitle1": "Trabajemos",
+    "contactTitle2": "juntos.",
+    "contactDesc": "Disponible para proyectos freelance, posiciones full-time y consultoría técnica. Construyamos algo increíble juntos.",
+    "contactEmail": "Enviar email",
+    "contactLI": "LinkedIn",
+    "contactGH": "GitHub",
+    "footerStack": "React 19 · Vite · Motion",
+    "currentBadge": "Actual",
+    "langToggle": "EN",
+    "projView": "Ver proyecto"
+  }
+}

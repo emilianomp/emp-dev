@@ -1,0 +1,26 @@
+.tag {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  padding: 3px 10px;
+  border-radius: var(--r-pill);
+  background: var(--darkred-dim);
+  color: var(--darkred);
+  border: 1px solid rgba(26, 82, 118, 0.15);
+  white-space: nowrap;
+  transition: background var(--dur-fast) ease;
+}
+
+.tag:hover {
+  background: rgba(26, 82, 118, 0.2);
+}
+
+.light {
+  background: rgba(79, 195, 247, 0.12);
+  color: var(--sky);
+  border-color: rgba(79, 195, 247, 0.22);
+}
+
+.light:hover {
+  background: rgba(79, 195, 247, 0.22);
+}

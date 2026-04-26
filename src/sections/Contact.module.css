@@ -1,0 +1,96 @@
+.section {
+  background: var(--slate);
+  padding: var(--sp-10) var(--gutter);
+  position: relative;
+  overflow: hidden;
+}
+
+.inner {
+  max-width: 680px;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+.heading {
+  font-size: var(--text-3xl);
+  margin-bottom: var(--sp-5);
+}
+
+.desc {
+  font-size: var(--text-lg);
+  font-weight: 300;
+  color: rgba(255,255,255,0.45);
+  line-height: 1.8;
+  margin-bottom: var(--sp-8);
+  max-width: 520px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.linkRow {
+  display: flex;
+  justify-content: center;
+  gap: var(--sp-4);
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-3);
+  padding: 14px 28px;
+  border-radius: var(--r-pill);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  text-decoration: none;
+  transition: transform 0.18s ease, background var(--dur-fast) ease,
+              box-shadow var(--dur-fast) ease;
+}
+.btn:hover { transform: translateY(-3px); }
+
+.primary {
+  background: var(--sky);
+  color: var(--slate);
+}
+.primary:hover { box-shadow: 0 8px 24px rgba(79,195,247,0.3); }
+
+.secondary {
+  background: var(--mist);
+  color: var(--white);
+  border: 1px solid rgba(255,255,255,0.13);
+}
+.secondary:hover { background: rgba(255,255,255,0.12); }
+
+.btnIcon {
+  font-style: normal;
+  font-family: var(--font-mono);
+  font-size: 13px;
+}
+
+/* ── Decorative elements ── */
+.gridBg {
+  position: absolute; inset: 0;
+  background-image:
+    linear-gradient(rgba(79,195,247,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(79,195,247,0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.orb {
+  position: absolute;
+  width: 420px; height: 420px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(79,195,247,0.07) 0%, transparent 70%);
+  top: -80px; right: -100px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+@media (max-width: 600px) {
+  .linkRow { flex-direction: column; align-items: stretch; }
+  .btn { justify-content: center; }
+}

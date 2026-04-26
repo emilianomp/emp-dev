@@ -1,0 +1,162 @@
+/* ═══════════════════════════════════════════
+   DESIGN TOKENS
+═══════════════════════════════════════════ */
+:root {
+  /* ── Colour palette — Red & Burgundy ── */
+  --ink: #0f0a0a;
+  --ink-soft: #1e1212;
+  --slate: #2a1010;
+  /* dark burgundy (panels oscuros) */
+  --slate-2: #3d1a1a;
+  --darkred: #8b1a1a;
+  /* rojo bordo principal */
+  --darkred-dim: rgba(139, 26, 26, 0.12);
+  --sky: #e05252;
+  /* rojo brillante (acento) */
+  --sky-2: #f08080;
+  /* rojo suave */
+  --ivory: #fdf6f6;
+  /* blanco cálido con tinte rosado */
+  --ivory-2: #f5e8e8;
+  --white: #ffffff;
+  --muted: #7a6060;
+  --stone: #b08a8a;
+  --border: rgba(139, 26, 26, 0.1);
+  --border-2: rgba(139, 26, 26, 0.06);
+  --mist: rgba(255, 255, 255, 0.055);
+
+  /* ── Typography ── */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Space Grotesk', system-ui, sans-serif;
+  --font-mono: 'Space Mono', 'Courier New', monospace;
+
+  /* ── Font sizes (fluid) ── */
+  --text-xs: 11px;
+  --text-sm: 13px;
+  --text-base: 16px;
+  --text-lg: 18px;
+  --text-xl: clamp(1.5rem, 2.5vw, 2rem);
+  --text-2xl: clamp(2rem, 3.5vw, 3rem);
+  --text-3xl: clamp(2.8rem, 5vw, 4.5rem);
+
+  /* ── Spacing ── */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+  --sp-8: 64px;
+  --sp-9: 96px;
+  --sp-10: 128px;
+
+  /* ── Radii ── */
+  --r-sm: 6px;
+  --r-md: 12px;
+  --r-lg: 20px;
+  --r-xl: 28px;
+  --r-pill: 100px;
+
+  /* ── Shadows ── */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.1);
+
+  /* ── Motion ── */
+  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 0.18s;
+  --dur-mid: 0.42s;
+  --dur-slow: 0.72s;
+
+  /* ── Layout ── */
+  --max-w: 1100px;
+  --nav-h: 64px;
+  --gutter: clamp(var(--sp-5), 5vw, var(--sp-8));
+}
+
+/* ═══════════════════════════════════════════
+   RESET
+═══════════════════════════════════════════ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--ivory);
+  color: var(--ink);
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+img,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font: inherit;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+/* ═══════════════════════════════════════════
+   LAYOUT UTILS
+═══════════════════════════════════════════ */
+.section-inner {
+  max-width: var(--max-w);
+  margin: 0 auto;
+}
+
+.section-pad {
+  padding: var(--sp-9) var(--gutter);
+}
+
+/* ═══════════════════════════════════════════
+   MOTION PREFERENCES
+═══════════════════════════════════════════ */
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

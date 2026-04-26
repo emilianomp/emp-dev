@@ -1,0 +1,27 @@
+.label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--darkred);
+  margin-bottom: var(--sp-3);
+}
+
+.line {
+  display: block;
+  width: 18px;
+  height: 1px;
+  background: currentColor;
+  flex-shrink: 0;
+}
+
+.light {
+  color: var(--sky);
+}
+
+.centered {
+  justify-content: center;
+}
