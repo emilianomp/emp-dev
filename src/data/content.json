@@ -41,7 +41,7 @@
   "featuredTags": [
     "React",
     "Next.js",
-    "Vue.js",
+    "TypeScript",
     "Tailwind",
     "Node.js",
     "Figma",
@@ -121,11 +121,11 @@
       "period": "Feb 2017 – Present",
       "location": "Buenos Aires, Argentina",
       "current": true,
-      "description": "End-to-end development of web applications with React, Next.js and Vue.js. Delivered solutions with WordPress, PHP, MySQL and MongoDB. Optimized performance, technical SEO and web accessibility. Autonomous project management and direct client relationships.",
+      "description": "End-to-end development of web applications with React, Next.js and TypeScript. Delivered solutions with WordPress, PHP, MySQL and MongoDB. Optimized performance, technical SEO and web accessibility. Autonomous project management and direct client relationships.",
       "stack": [
         "React",
         "Next.js",
-        "Vue.js",
+        "TypeScript",
         "MySQL",
         "MongoDB"
       ]
@@ -236,9 +236,9 @@
       "id": "conversion-landing",
       "type": "Landing · UX/UI",
       "title": "Conversion Landing",
-      "description": "High-conversion landing page designed in Figma and implemented in Vue.js. A/B testing and metrics optimization.",
+      "description": "High-conversion landing page designed in Figma and implemented in TypeScript. A/B testing and metrics optimization.",
       "stack": [
-        "Vue.js",
+        "TypeScript",
         "Tailwind",
         "Figma"
       ],
