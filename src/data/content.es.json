@@ -11,9 +11,9 @@
     "title": "Desarrollador Frontend",
     "tagline": "Interfaces que conectan y convierten.",
     "heroLines": [
-      "Interfaces que",
-      "conectan y",
-      "convierten."
+      "Interfaces que conectan y convierten.",
+      "Experiencias rápidas y accesibles.",
+      "Código sólido con diseño cuidado."
     ],
     "bio": "Desarrollador Frontend con más de 15 años de experiencia construyendo interfaces web de alto rendimiento. Especializado en React, Next.js y ecosistemas JavaScript modernos, con una sólida base en UX/UI y diseño visual. Colaboré con agencias en Argentina y España, liderando proyectos que combinan excelencia técnica con experiencia de usuario de calidad.",
     "quote": "El buen código es como el buen diseño: invisible para el usuario, esencial para el resultado.",
@@ -33,7 +33,7 @@
     },
     {
       "id": "countries",
-      "value": 3,
+      "value": 2,
       "suffix": "",
       "label": "Países"
     },
@@ -63,7 +63,7 @@
         "JavaScript ES6+",
         "React + Hooks",
         "Next.js",
-        "Vue.js + Quasar",
+        "TypeScript",
         "Bootstrap + Tailwind CSS"
       ]
     },

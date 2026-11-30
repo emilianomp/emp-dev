@@ -1,8 +1,8 @@
-import { motion } from 'motion/react'
+import { useEffect, useState } from 'react'
+import { AnimatePresence, motion } from 'motion/react'
 import { useLang } from '@/hooks/useLang.jsx'
 import StatCounter from '@/components/StatCounter'
 import TechTag from '@/components/TechTag'
-import SectionLabel from '@/components/SectionLabel'
 import s from './Hero.module.css'
 
 const fade = (delay = 0) => ({
@@ -14,6 +14,16 @@ const fade = (delay = 0) => ({
 export default function Hero() {
   const { content } = useLang()
   const { person, stats, featuredTags, ui } = content
+  const phrases = person.heroLines?.length ? person.heroLines : [person.tagline]
+  const [phraseIndex, setPhraseIndex] = useState(0)
+
+  useEffect(() => {
+    if (phrases.length < 2) return
+    const id = setInterval(() => {
+      setPhraseIndex((i) => (i + 1) % phrases.length)
+    }, 5500)
+    return () => clearInterval(id)
+  }, [phrases.length])
 
   return (
     <section id="hero" className={s.hero} aria-label={person.title}>
@@ -30,19 +40,20 @@ export default function Hero() {
         </motion.p>
 
         <h1 className={s.heading}>
-          {person.heroLines.map((line, i) => (
-            <span key={i} className={s.lineWrap}>
-              <motion.span className={s.lineInner}
-                initial={{ y: '100%', opacity: 0 }}
-                animate={{ y: '0%', opacity: 1 }}
-                transition={{ duration: 0.8, delay: 0.2 + i * 0.13, ease: [0.22,1,0.36,1] }}
+          <span className={s.phraseWrap} aria-live="polite">
+            <AnimatePresence mode="wait" initial={false}>
+              <motion.span
+                key={phraseIndex}
+                className={s.phrase}
+                initial={{ x: -16, opacity: 0 }}
+                animate={{ x: 0, opacity: 1 }}
+                exit={{ x: 16, opacity: 0 }}
+                transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
               >
-                {i === 1
-                  ? <><em>{line.split(' ')[0]}</em>{' '}{line.split(' ').slice(1).join(' ')}</>
-                  : line}
+                {phrases[phraseIndex]}
               </motion.span>
-            </span>
-          ))}
+            </AnimatePresence>
+          </span>
         </h1>
 
         <motion.p className={s.bio} {...fade(0.55)}>{person.bio}</motion.p>

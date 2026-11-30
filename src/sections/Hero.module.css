@@ -39,21 +39,19 @@
   font-weight: 400;
   color: var(--ink);
   margin-bottom: var(--sp-6);
+  min-height: calc(1.1em * 3);
 }
 
-.heading em {
-  font-style: italic;
-  color: var(--darkred);
-}
-
-.lineWrap {
+.phraseWrap {
   display: block;
   overflow: hidden;
+  min-height: calc(1.1em * 3);
   padding-bottom: 0.06em;
 }
 
-.lineInner {
+.phrase {
   display: block;
+  min-height: calc(1.1em * 3);
 }
 
 .bio {

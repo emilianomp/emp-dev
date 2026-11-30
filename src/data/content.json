@@ -11,9 +11,9 @@
     "title": "Frontend Developer",
     "tagline": "Interfaces that connect and convert.",
     "heroLines": [
-      "Interfaces that",
-      "connect and",
-      "convert."
+      "Interfaces that connect and convert.",
+      "Fast experiences built to be accessible.",
+      "Solid code with thoughtful design."
     ],
     "bio": "Frontend Developer with 15+ years of experience building high-performance web interfaces. Specialized in React, Next.js and modern JavaScript ecosystems, with a strong foundation in UX/UI and visual design. Collaborated with agencies in Argentina and Spain, leading projects that combine technical excellence with quality user experience.",
     "quote": "Good code is like good design: invisible to the user, essential to the result.",
@@ -33,15 +33,9 @@
     },
     {
       "id": "countries",
-      "value": 3,
+      "value": 2,
       "suffix": "",
       "label": "Countries"
-    },
-    {
-      "id": "projects",
-      "value": 60,
-      "suffix": "+",
-      "label": "Projects"
     }
   ],
   "featuredTags": [
@@ -63,7 +57,7 @@
         "JavaScript ES6+",
         "React + Hooks",
         "Next.js",
-        "Vue.js + Quasar",
+        "TypeScript",
         "Bootstrap + Tailwind CSS"
       ]
     },
