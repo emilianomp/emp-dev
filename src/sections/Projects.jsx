@@ -1,4 +1,3 @@
-import { useState } from 'react'
 import { AnimatePresence } from 'motion/react'
 import { useLang } from '@/hooks/useLang.jsx'
 import RevealBox from '@/components/RevealBox'
@@ -10,15 +9,7 @@ import s from './Projects.module.css'
 export default function Projects() {
   const { content } = useLang()
   const { projects, ui } = content
-  const [showAll, setShowAll] = useState(false)
-
-  const featured = projects.filter((p) => p.featured)
-  const visible  = showAll ? projects : featured
-  const hiddenCount = projects.length - featured.length
-
-  const moreLabel = (ui?.projShowMore || 'Show {n} more project{s}')
-    .replace('{n}', hiddenCount)
-    .replace('{s}', hiddenCount > 1 ? 's' : '')
+  const visible = projects.slice(0, 3)
 
   return (
     <section id="projects" className={s.section} aria-label={ui?.projTitle}>
@@ -69,15 +60,7 @@ export default function Projects() {
           </AnimatePresence>
         </div>
 
-        {!showAll && hiddenCount > 0 && (
-          <RevealBox>
-            <div className={s.moreWrap}>
-              <button className={s.moreBtn} onClick={() => setShowAll(true)}>
-                {moreLabel}
-              </button>
-            </div>
-          </RevealBox>
-        )}
+
       </div>
     </section>
   )

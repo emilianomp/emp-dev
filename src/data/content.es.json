@@ -205,45 +205,48 @@
   ],
   "projects": [
     {
-      "id": "react-dashboard",
-      "type": "App Web · SaaS",
-      "title": "Dashboard React",
-      "description": "Aplicación de gestión construida con React y Next.js. Panel de control con autenticación JWT, gráficos en tiempo real y diseño completamente responsive.",
+      "id": "orbitpid",
+      "type": "Dashboard · SaaS",
+      "title": "Orbitpid",
+      "description": "Dashboard de analítica de producto dark, interactivo y responsive (frontend). KPIs, gráficos (Recharts), actividad, reportes y exportación CSV, con datos mock deterministas y ajustes persistidos en localStorage.",
       "stack": [
-        "React",
         "Next.js",
-        "MongoDB"
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
       ],
-      "url": "#",
-      "repo": "#",
-      "featured": true
-    },
-    {
-      "id": "woocommerce-store",
-      "type": "E-Commerce · WordPress",
-      "title": "Tienda WooCommerce",
-      "description": "Desarrollo completo de e-commerce con WooCommerce. Optimización de conversión y performance. Integración de pasarelas de pago.",
-      "stack": [
-        "WordPress",
-        "PHP",
-        "WooCommerce"
-      ],
-      "url": "#",
+      "url": "https://orbitpid.vercel.app/",
       "repo": null,
       "featured": true
     },
     {
-      "id": "conversion-landing",
-      "type": "Landing · UX/UI",
-      "title": "Landing de Conversión",
-      "description": "Landing page de alta conversión diseñada en Figma e implementada en TypeScript. Pruebas A/B y optimización de métricas.",
+      "id": "nomadtravel",
+      "type": "Web App · Travel",
+      "title": "NomadTravel",
+      "description": "Experiencia editorial de descubrimiento de viajes (frontend): destinos, experiencias, alojamientos, favoritos, planner y flujo de reserva simulado, con diseño premium y animaciones.",
       "stack": [
+        "Next.js",
+        "React",
         "TypeScript",
-        "Tailwind",
-        "Figma"
+        "Tailwind CSS"
       ],
-      "url": "#",
-      "repo": "#",
+      "url": "https://nomadtravel-seven.vercel.app/",
+      "repo": null,
+      "featured": true
+    },
+    {
+      "id": "vokiku",
+      "type": "SaaS · Plataforma IA",
+      "title": "Vokiku",
+      "description": "Plataforma SaaS multi-tenant para empleados de IA por rubro: landing, dashboard, gestión de empresas, perfiles, base de conocimiento, conversaciones y automatizaciones.",
+      "stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "url": "https://vokiku.vercel.app/",
+      "repo": null,
       "featured": true
     },
     {
