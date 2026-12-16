@@ -1,13 +1,20 @@
 import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
+import { createRoot, hydrateRoot } from 'react-dom/client'
 import './styles/global.css'
 import App from './App.jsx'
 import { LangProvider } from './hooks/useLang.jsx'
 
-createRoot(document.getElementById('root')).render(
+const rootEl = document.getElementById('root')
+const appTree = (
   <StrictMode>
-    <LangProvider>
+    <LangProvider initialLang="es">
       <App />
     </LangProvider>
   </StrictMode>
 )
+
+if (rootEl.firstElementChild) {
+  hydrateRoot(rootEl, appTree)
+} else {
+  createRoot(rootEl).render(appTree)
+}

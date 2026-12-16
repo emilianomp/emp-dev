@@ -1,14 +1,13 @@
-import { useState, useEffect } from 'react'
+import { useEffect, useState } from 'react'
 
 /**
- * useScrollProgress
- * Returns 0–1 representing how far the user has scrolled the full page.
- * Throttled with requestAnimationFrame for performance.
+ * useScrollProgress — RAF-throttled normalized scroll progress (0 to 1).
  */
 export function useScrollProgress() {
   const [progress, setProgress] = useState(0)
 
   useEffect(() => {
+    if (typeof window === 'undefined') return
     let rafId = null
 
     const update = () => {
@@ -19,14 +18,15 @@ export function useScrollProgress() {
     }
 
     const onScroll = () => {
-      if (!rafId) rafId = requestAnimationFrame(update)
+      if (!rafId) rafId = window.requestAnimationFrame(update)
     }
 
     window.addEventListener('scroll', onScroll, { passive: true })
     update()
+
     return () => {
       window.removeEventListener('scroll', onScroll)
-      if (rafId) cancelAnimationFrame(rafId)
+      if (rafId) window.cancelAnimationFrame(rafId)
     }
   }, [])
 

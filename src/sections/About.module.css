@@ -1,157 +1,107 @@
 .section {
-  background: var(--white);
-  padding: var(--sp-9) var(--gutter);
+  background: var(--surface-1);
+  border-bottom: 1px solid var(--border-subtle);
 }
 
-.grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: var(--sp-10);
-  align-items: start;
-}
-
-/* ── TEXT ── */
-.heading {
-  font-size: var(--text-2xl);
-  margin-bottom: var(--sp-6);
+.approachCol {
+  grid-column: span 6;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--sp-6);
+  background: var(--bg-base);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--r-lg);
+  padding: var(--sp-8);
 }
 
 .body {
-  font-size: var(--text-base);
-  font-weight: 300;
-  color: var(--muted);
-  line-height: 1.9;
-  margin-bottom: var(--sp-5);
+  font-size: var(--text-body);
+  color: var(--text-secondary);
+  line-height: var(--lh-body);
+  max-width: var(--measure);
 }
 
 .quote {
+  font-size: var(--text-h3);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-heading);
+  letter-spacing: var(--tracking-subheading);
+  color: var(--text-primary);
+  padding-left: var(--sp-4);
+  border-left: 2px solid var(--accent);
+}
+
+.credentialsCol {
+  grid-column: span 6;
   display: flex;
-  gap: var(--sp-4);
-  margin: var(--sp-6) 0;
-  font-family: var(--font-display);
-  font-style: italic;
-  font-size: 1.25rem;
-  font-weight: 400;
-  color: var(--ink);
-  line-height: 1.55;
+  flex-direction: column;
+  gap: var(--sp-6);
 }
 
-.quoteBar {
-  display: block;
-  width: 3px;
-  min-height: 100%;
-  background: var(--sky);
-  border-radius: 2px;
-  flex-shrink: 0;
+.block {
+  background: var(--bg-base);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--r-lg);
+  padding: var(--sp-6);
 }
 
-/* Languages / Interests */
-.extras {
-  display: flex;
-  gap: var(--sp-7);
-  margin-top: var(--sp-6);
-  padding-top: var(--sp-5);
-  border-top: 1px solid var(--border);
-}
-
-.extraGroup {
-  flex: 1;
-}
-
-.extraTitle {
+.blockTitle {
   font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  letter-spacing: 1.5px;
+  font-size: var(--text-mono);
+  font-weight: var(--fw-medium);
   text-transform: uppercase;
-  color: var(--darkred);
-  margin-bottom: var(--sp-3);
+  letter-spacing: var(--tracking-mono);
+  color: var(--accent);
+  margin-bottom: var(--sp-4);
 }
 
-.extraItem {
-  font-size: 14px;
-  font-weight: 300;
-  color: var(--muted);
-  margin-bottom: var(--sp-1);
-  line-height: 1.6;
-}
-
-.extraItem strong {
-  font-weight: 500;
-  color: var(--ink-soft);
-}
-
-/* ── FACTS ── */
-.factsCol {
+.eduList,
+.langList {
   display: flex;
   flex-direction: column;
   gap: var(--sp-3);
-  padding-top: var(--sp-9);
-  /* align with text below heading */
 }
 
-.fact {
+.eduItem,
+.langItem {
   display: flex;
-  align-items: flex-start;
+  align-items: baseline;
+  justify-content: space-between;
   gap: var(--sp-4);
-  padding: var(--sp-4) var(--sp-5);
-  background: var(--ivory);
-  border: 1px solid var(--border);
-  border-radius: var(--r-md);
-  transition: border-color var(--dur-mid) ease,
-    transform var(--dur-mid) var(--ease-spring),
-    box-shadow var(--dur-mid) ease;
+  padding-bottom: var(--sp-3);
+  border-bottom: 1px solid var(--border-subtle);
 }
 
-.fact:hover {
-  border-color: rgba(26, 82, 118, 0.22);
-  transform: translateX(6px);
-  box-shadow: var(--shadow-sm);
+.eduItem:last-child,
+.langItem:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
 }
 
-.factIcon {
-  width: 38px;
-  height: 38px;
-  border-radius: 10px;
-  background: var(--darkred-dim);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 17px;
+.eduDegree,
+.langName {
+  font-size: var(--text-small);
+  font-weight: var(--fw-medium);
+  color: var(--text-primary);
+}
+
+.eduInst,
+.langLevel {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+}
+
+.eduYear {
+  font-family: var(--font-mono);
+  font-size: var(--text-mono);
+  color: var(--text-muted);
   flex-shrink: 0;
 }
 
-.factTitle {
-  display: block;
-  font-size: 14px;
-  font-weight: 500;
-  color: var(--ink);
-  margin-bottom: 2px;
-}
-
-.factSub {
-  font-size: var(--text-sm);
-  color: var(--muted);
-  font-weight: 300;
-}
-
-@media (max-width: 900px) {
-  .grid {
-    grid-template-columns: 1fr;
-    gap: var(--sp-8);
-  }
-
-  .factsCol {
-    padding-top: 0;
-  }
-
-  .section {
-    padding: var(--sp-8) var(--gutter);
-  }
-}
-
-@media (max-width: 480px) {
-  .extras {
-    flex-direction: column;
-    gap: var(--sp-5);
+@media (max-width: 960px) {
+  .approachCol,
+  .credentialsCol {
+    grid-column: span 12;
   }
 }

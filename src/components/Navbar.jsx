@@ -1,137 +1,138 @@
-import { useState, useEffect } from 'react'
-import { motion, AnimatePresence } from 'motion/react'
+import { useEffect, useState } from 'react'
 import { useLang } from '@/hooks/useLang.jsx'
 import { useScrollProgress } from '@/hooks/useScrollProgress'
 import s from './Navbar.module.css'
 
 export default function Navbar() {
   const { content, lang, setLang } = useLang()
-  const { nav, person, ui } = content
+  const { nav, ui } = content
   const progress = useScrollProgress()
   const [scrolled, setScrolled] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
 
   useEffect(() => {
-    const fn = () => setScrolled(window.scrollY > 48)
-    window.addEventListener('scroll', fn, { passive: true })
-    return () => window.removeEventListener('scroll', fn)
+    const onScroll = () => setScrolled(window.scrollY > 24)
+    window.addEventListener('scroll', onScroll, { passive: true })
+    onScroll()
+    return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
   useEffect(() => {
-    document.body.style.overflow = menuOpen ? 'hidden' : ''
-    return () => { document.body.style.overflow = '' }
+    if (!menuOpen) return undefined
+    document.body.style.overflow = 'hidden'
+    const onKeyDown = (e) => {
+      if (e.key === 'Escape') setMenuOpen(false)
+    }
+    window.addEventListener('keydown', onKeyDown)
+    return () => {
+      document.body.style.overflow = ''
+      window.removeEventListener('keydown', onKeyDown)
+    }
   }, [menuOpen])
 
-  const close = () => setMenuOpen(false)
   const toggleLang = () => setLang(lang === 'es' ? 'en' : 'es')
-  const nextLang = lang === 'es' ? 'EN' : 'ES'
+  const closeMenu = () => setMenuOpen(false)
 
   return (
     <>
-      <header className={[s.nav, scrolled ? s.scrolled : ''].join(' ')} role="banner">
-        {/* Progress bar */}
-        <motion.div
-          className={s.progressBar}
-          style={{ scaleX: progress, transformOrigin: 'left' }}
-          role="progressbar"
-          aria-valuenow={Math.round(progress * 100)}
-          aria-valuemin={0}
-          aria-valuemax={100}
+      <header className={[s.header, scrolled ? s.scrolled : ''].filter(Boolean).join(' ')}>
+        <div
+          className={s.progress}
+          style={{ transform: `scaleX(${progress})` }}
+          aria-hidden="true"
         />
 
-        <a href="#hero" className={s.logo} aria-label="Back to top">
-          <span className={s.cursor} aria-hidden="true" />
-          emp.dev
-        </a>
+        <div className={s.inner}>
+          <a href="#hero" className={s.brand} aria-label={ui.backToTop}>
+            <span className={s.brandMark} aria-hidden="true" />
+            <span>emp.dev</span>
+          </a>
 
-        {/* Desktop nav */}
-        <nav aria-label="Main navigation">
-          <ul className={s.links} role="list">
-            {nav.map(({ label, href }) => (
-              <li key={href}>
-                <a href={href} className={s.link}>{label}</a>
+          <nav className={s.nav} aria-label="Navegación principal">
+            <ul className={s.links}>
+              {nav.map((item) => (
+                <li key={item.href}>
+                  <a href={item.href} className={s.link}>
+                    {item.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+
+          <div className={s.actions}>
+            <button
+              type="button"
+              className={s.langBtn}
+              onClick={toggleLang}
+              aria-label={ui.langToggleLabel}
+            >
+              {ui.langToggleShort}
+            </button>
+
+            <a href="#contact" className={s.cta}>
+              {ui.navCta}
+            </a>
+
+            <button
+              type="button"
+              className={s.menuBtn}
+              aria-label={menuOpen ? ui.closeMenu : ui.openMenu}
+              aria-expanded={menuOpen}
+              aria-controls="mobile-nav-drawer"
+              onClick={() => setMenuOpen((prev) => !prev)}
+            >
+              <span className={[s.bar, menuOpen ? s.barTopOpen : ''].filter(Boolean).join(' ')} />
+              <span className={[s.bar, menuOpen ? s.barBottomOpen : ''].filter(Boolean).join(' ')} />
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <div
+        id="mobile-nav-drawer"
+        className={[s.drawer, menuOpen ? s.drawerOpen : ''].filter(Boolean).join(' ')}
+        aria-hidden={!menuOpen}
+      >
+        <nav aria-label="Navegación móvil">
+          <ul className={s.drawerLinks}>
+            {nav.map((item) => (
+              <li key={item.href}>
+                <a
+                  href={item.href}
+                  className={s.drawerLink}
+                  tabIndex={menuOpen ? 0 : -1}
+                  onClick={closeMenu}
+                >
+                  {item.label}
+                </a>
               </li>
             ))}
           </ul>
         </nav>
 
-        <div className={s.actions}>
-          {/* Language toggle */}
+        <div className={s.drawerFooter}>
           <button
-            className={s.langBtn}
-            onClick={toggleLang}
-            aria-label={`Switch to ${nextLang}`}
-            title={`Switch to ${nextLang}`}
+            type="button"
+            className={s.drawerLang}
+            tabIndex={menuOpen ? 0 : -1}
+            onClick={() => {
+              toggleLang()
+              closeMenu()
+            }}
           >
-            <span className={s.langIcon} aria-hidden="true">🌐</span>
-            {nextLang}
+            {ui.langToggleShort}
           </button>
-
-          <a href={`mailto:${person.email}`} className={s.cta}>
-            {ui?.navCta || 'Contact'}
+          <a
+            href="#contact"
+            className={s.drawerCta}
+            tabIndex={menuOpen ? 0 : -1}
+            onClick={closeMenu}
+          >
+            {ui.navCta}
           </a>
         </div>
-
-        {/* Mobile hamburger */}
-        <button
-          className={s.hamburger}
-          aria-label={menuOpen ? 'Close menu' : 'Open menu'}
-          aria-expanded={menuOpen}
-          aria-controls="mobile-menu"
-          onClick={() => setMenuOpen(v => !v)}
-        >
-          <motion.span className={s.bar}
-            animate={menuOpen ? { rotate: 45, y: 7 } : { rotate: 0, y: 0 }}
-            transition={{ duration: 0.3, ease: [0.22,1,0.36,1] }} />
-          <motion.span className={s.bar}
-            animate={menuOpen ? { opacity: 0, scaleX: 0 } : { opacity: 1, scaleX: 1 }}
-            transition={{ duration: 0.2 }} />
-          <motion.span className={s.bar}
-            animate={menuOpen ? { rotate: -45, y: -7 } : { rotate: 0, y: 0 }}
-            transition={{ duration: 0.3, ease: [0.22,1,0.36,1] }} />
-        </button>
-      </header>
-
-      {/* Mobile menu */}
-      <AnimatePresence>
-        {menuOpen && (
-          <motion.div
-            id="mobile-menu"
-            className={s.mobileMenu}
-            initial={{ opacity: 0, y: -16 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -12 }}
-            transition={{ duration: 0.35, ease: [0.22,1,0.36,1] }}
-            role="dialog"
-            aria-modal="true"
-            aria-label="Mobile navigation"
-          >
-            <nav>
-              <ul role="list">
-                {nav.map(({ label, href }, i) => (
-                  <motion.li key={href}
-                    initial={{ opacity: 0, y: 20 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ delay: i * 0.07, duration: 0.4, ease: [0.22,1,0.36,1] }}
-                  >
-                    <a href={href} className={s.mobileLink} onClick={close}>{label}</a>
-                  </motion.li>
-                ))}
-              </ul>
-            </nav>
-            <motion.div className={s.mobileBottom}
-              initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.32 }}
-            >
-              <button className={s.mobileLangBtn} onClick={() => { toggleLang(); close() }}>
-                🌐 {nextLang}
-              </button>
-              <a href={`mailto:${person.email}`} className={s.mobileCta} onClick={close}>
-                {ui?.navCta || 'Contact'} →
-              </a>
-            </motion.div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      </div>
     </>
   )
 }

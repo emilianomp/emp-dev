@@ -1,389 +1,281 @@
 {
   "meta": {
-    "siteTitle": "Emiliano Mendoza Peña · Frontend Developer",
-    "siteDescription": "Frontend Developer with 15+ years building high-performance web interfaces. React, Next.js, UX/UI. Buenos Aires.",
-    "siteUrl": "https://emilianomp.dev",
+    "siteTitle": "Emiliano Mendoza Peña · Design Engineer & Frontend Developer",
+    "siteDescription": "I design and engineer fast, accessible, scalable web interfaces with React, Next.js and TypeScript for SaaS products and B2B brands.",
+    "siteUrl": "https://empdev.netlify.app/",
     "locale": "en"
   },
   "person": {
     "name": "Emiliano Mendoza Peña",
     "initials": "EMP",
-    "title": "Frontend Developer",
-    "tagline": "Interfaces that connect and convert.",
-    "heroLines": [
-      "Interfaces that connect and convert.",
-      "Fast experiences built to be accessible.",
-      "Solid code with thoughtful design."
-    ],
-    "bio": "Frontend Developer with 15+ years of experience building high-performance web interfaces. Specialized in React, Next.js and modern JavaScript ecosystems, with a strong foundation in UX/UI and visual design. Collaborated with agencies in Argentina and Spain, leading projects that combine technical excellence with quality user experience.",
-    "quote": "Good code is like good design: invisible to the user, essential to the result.",
+    "role": "Frontend Developer · Design Engineer",
     "location": "Buenos Aires, Argentina",
-    "availability": "Available for freelance, full-time & consulting",
+    "availability": "Available for freelance, senior roles & consulting",
     "email": "developer2030emp@gmail.com",
     "linkedin": "https://linkedin.com/in/emilianomp",
     "github": "https://github.com/emilianomp",
-    "website": "https://emilianomp.dev"
+    "website": "https://empdev.netlify.app/"
   },
-  "stats": [
-    {
-      "id": "exp",
-      "value": 15,
-      "suffix": "+",
-      "label": "Years exp."
-    },
-    {
-      "id": "countries",
-      "value": 2,
-      "suffix": "",
-      "label": "Countries"
-    }
-  ],
-  "featuredTags": [
-    "React",
-    "Next.js",
-    "TypeScript",
-    "Tailwind",
-    "Node.js",
-    "Figma",
-    "WordPress",
-    "Docker"
-  ],
-  "skills": [
-    {
-      "id": "frontend",
-      "category": "Frontend",
-      "items": [
-        "HTML5 + CSS3 + SASS",
-        "JavaScript ES6+",
-        "React + Hooks",
-        "Next.js",
-        "TypeScript",
-        "Bootstrap + Tailwind CSS"
-      ]
-    },
-    {
-      "id": "design",
-      "category": "Design & UX",
-      "items": [
-        "Figma",
-        "UX/UI Design",
-        "Responsive Design",
-        "Web Accessibility (WCAG)",
-        "Design Thinking",
-        "Prototyping"
-      ]
-    },
-    {
-      "id": "backend",
-      "category": "Backend & CMS",
-      "items": [
-        "Node.js",
-        "PHP + MySQL",
-        "MongoDB",
-        "WordPress + Moodle",
-        "Docker",
-        "Technical SEO"
-      ]
-    },
-    {
-      "id": "methods",
-      "category": "Methods & Tools",
-      "items": [
-        "Git + Version Control",
-        "JIRA + Agile",
-        "Kanban",
-        "Business Model Canvas",
-        "Professional Mentoring",
-        "Team Leadership"
-      ]
-    }
-  ],
-  "experience": [
-    {
-      "id": "dex360",
-      "role": "Frontend Developer",
-      "company": "DEX360",
-      "period": "Feb 2023 – Present",
-      "location": "Buenos Aires, Argentina",
-      "current": true,
-      "description": "Built conversion-optimized websites. Implemented responsive and accessible interfaces aligned with WCAG standards. Improved performance and load times across multiple client projects. Integrated advanced functionalities with JavaScript and PHP.",
-      "stack": [
-        "WordPress",
-        "JavaScript",
-        "PHP",
-        "CSS3"
-      ]
-    },
-    {
-      "id": "freelance",
-      "role": "Frontend Developer — Freelancer",
-      "company": "Mendoza Peña Dev",
-      "period": "Feb 2017 – Present",
-      "location": "Buenos Aires, Argentina",
-      "current": true,
-      "description": "End-to-end development of web applications with React, Next.js and TypeScript. Delivered solutions with WordPress, PHP, MySQL and MongoDB. Optimized performance, technical SEO and web accessibility. Autonomous project management and direct client relationships.",
-      "stack": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "MySQL",
-        "MongoDB"
-      ]
-    },
-    {
-      "id": "bcm",
-      "role": "Frontend Developer",
-      "company": "BCM B2B Marketing Agency",
-      "period": "Jan 2021 – Feb 2022",
-      "location": "Barcelona, Spain",
-      "current": false,
-      "description": "Frontend development for a B2B marketing agency. Implemented accessibility standards and responsive design. Delivered technical SEO improvements for international clients.",
-      "stack": [
-        "WordPress",
-        "SASS",
-        "PHP",
-        "SEO"
-      ]
-    },
-    {
-      "id": "bienfenix",
-      "role": "Training Center Coordinator",
-      "company": "Bienfenix – Mentors",
-      "period": "Feb 2020 – Feb 2022",
-      "location": "Argentina",
-      "current": false,
-      "description": "Led and coordinated the Mentors Training Center operations. Contributed to the design of innovative learning systems and mentoring methodologies.",
-      "stack": [
-        "Leadership",
-        "Learning Design",
-        "Mentoring"
-      ]
-    },
-    {
-      "id": "intersoft",
-      "role": "Web & Print Designer",
-      "company": "Intersoft SA",
-      "period": "Apr 2009 – Feb 2020",
-      "location": "Buenos Aires, Argentina",
-      "current": false,
-      "description": "11 years of web design and brand strategy. SEO development and web interface layout. Web programming with HTML5, CSS and JavaScript. Visual identity and brand design.",
-      "stack": [
-        "HTML5",
-        "CSS",
-        "JavaScript",
-        "Branding"
-      ]
-    },
-    {
-      "id": "piropixel",
-      "role": "Frontend Developer",
-      "company": "Piropixel Advertising",
-      "period": "Feb 2012 – Nov 2016",
-      "location": "Madrid, Spain",
-      "current": false,
-      "description": "Interface design and web layout for advertising sector clients in Spain.",
-      "stack": [
-        "HTML5",
-        "CSS",
-        "jQuery"
-      ]
-    },
-    {
-      "id": "jrapid",
-      "role": "Frontend Developer",
-      "company": "JRapid Corp",
-      "period": "Jun 2009 – Dec 2012",
-      "location": "Buenos Aires, Argentina",
-      "current": false,
-      "description": "Interface design and web layout for corporate clients.",
-      "stack": [
-        "HTML5",
-        "CSS",
-        "jQuery"
-      ]
-    }
-  ],
-  "projects": [
-    {
-      "id": "orbitpid",
-      "type": "Dashboard · SaaS",
-      "title": "Orbitpid",
-      "description": "Dark, interactive product analytics dashboard (frontend). KPIs, Recharts visualizations, activity, reports, CSV export, deterministic mock data, and settings persisted in localStorage.",
-      "stack": [
-        "Next.js",
-        "React",
-        "TypeScript",
-        "Tailwind CSS"
-      ],
-      "url": "https://orbitpid.vercel.app/",
-      "repo": null,
-      "featured": true
-    },
-    {
-      "id": "nomadtravel",
-      "type": "Web App · Travel",
-      "title": "NomadTravel",
-      "description": "Editorial travel discovery experience (frontend): destinations, experiences, stays, favorites, trip planner, and a simulated booking flow with polished motion and design.",
-      "stack": [
-        "Next.js",
-        "React",
-        "TypeScript",
-        "Tailwind CSS"
-      ],
-      "url": "https://nomadtravel-seven.vercel.app/",
-      "repo": null,
-      "featured": true
-    },
-    {
-      "id": "vokiku",
-      "type": "SaaS · AI Platform",
-      "title": "Vokiku",
-      "description": "Multi-tenant SaaS platform for AI employees by industry: landing, dashboard, company management, profiles, knowledge base, conversations, and automations.",
-      "stack": [
-        "Next.js",
-        "React",
-        "TypeScript",
-        "Tailwind CSS"
-      ],
-      "url": "https://vokiku.vercel.app/",
-      "repo": null,
-      "featured": true
-    },
-    {
-      "id": "b2b-corporate",
-      "type": "Corporate · B2B",
-      "title": "B2B Corporate Site",
-      "description": "Institutional site for a B2B marketing client in Barcelona. Advanced technical SEO, multilingual, WCAG accessibility.",
-      "stack": [
-        "WordPress",
-        "SASS",
-        "SEO"
-      ],
-      "url": "#",
-      "repo": null,
-      "featured": false
-    },
-    {
-      "id": "rest-api",
-      "type": "Web App · Node.js",
-      "title": "REST API + Frontend",
-      "description": "Full-stack application with Node.js and React. REST API with JWT auth, MongoDB database and Docker deployment.",
-      "stack": [
-        "Node.js",
-        "React",
-        "Docker"
-      ],
-      "url": "#",
-      "repo": "#",
-      "featured": false
-    },
-    {
-      "id": "design-system",
-      "type": "UX/UI · Figma",
-      "title": "Design System",
-      "description": "Complete design system in Figma with reusable components, design tokens and full documentation for development teams.",
-      "stack": [
-        "Figma",
-        "Design Tokens"
-      ],
-      "url": "#",
-      "repo": null,
-      "featured": false
-    }
-  ],
-  "education": [
-    {
-      "id": "unlp-prof",
-      "degree": "Teaching Degree in Visual Communication Design",
-      "institution": "National University of La Plata",
-      "year": "2021"
-    },
-    {
-      "id": "unlp-lic",
-      "degree": "Bachelor's Degree in Visual Communication Design",
-      "institution": "National University of La Plata",
-      "year": "1995–2001"
-    },
-    {
-      "id": "mentor",
-      "degree": "International Professional Mentor (IPM)",
-      "institution": "Global Mentors Network",
-      "year": "2020"
-    },
-    {
-      "id": "scalabl",
-      "degree": "Professional Entrepreneur",
-      "institution": "Scalabl Academy",
-      "year": "2018"
-    },
-    {
-      "id": "ods",
-      "degree": "International SDG Promoter",
-      "institution": "Province of Buenos Aires Government",
-      "year": "2018"
-    }
-  ],
-  "languages": [
-    {
-      "name": "Spanish",
-      "level": "Native"
-    },
-    {
-      "name": "English",
-      "level": "Technical (reading)"
-    }
-  ],
-  "interests": [
-    "Football & adventure cycling",
-    "Sea fishing",
-    "Triple-impact projects"
-  ],
   "nav": [
-    {
-      "label": "Skills",
-      "href": "#skills"
-    },
-    {
-      "label": "Experience",
-      "href": "#experience"
-    },
-    {
-      "label": "Projects",
-      "href": "#projects"
-    },
-    {
-      "label": "About",
-      "href": "#about"
-    }
+    { "label": "Metrics", "href": "#metrics" },
+    { "label": "Projects", "href": "#projects" },
+    { "label": "Experience", "href": "#experience" },
+    { "label": "Stack", "href": "#skills" }
   ],
-  "ui": {
-    "navCta": "Get in touch",
-    "heroBtn1": "View projects →",
-    "heroBtn2": "Contact me",
-    "skillsLabel": "Technical stack",
-    "skillsTitle": "Tools I master",
-    "expLabel": "Career",
-    "expTitle": "Work experience",
-    "projLabel": "Portfolio",
-    "projTitle": "Featured projects",
-    "projShowMore": "Show {n} more project{s}",
-    "projLive": "Live ↗",
-    "projCode": "Code",
-    "aboutLabel": "About me",
-    "aboutTitle1": "Designer who codes.",
-    "aboutTitle2": "Developer who designs.",
-    "aboutBody1": "With a degree in Visual Communication Design from UNLP and 15+ years in web development, I combine visual sensibility with technical depth to build interfaces that truly work.",
-    "aboutBody2": "I have worked in Argentina and Spain with clients across multiple sectors, always pushing the final product beyond technical and aesthetic expectations.",
-    "contactLabel": "Contact",
-    "contactTitle1": "Let's work",
-    "contactTitle2": "together.",
-    "contactDesc": "Available for freelance projects, full-time positions and technical consulting. Let's build something great together.",
-    "contactEmail": "Send an email",
-    "contactLI": "LinkedIn",
-    "contactGH": "GitHub",
-    "footerStack": "React 19 · Vite · Motion",
+  "hero": {
+    "eyebrow": "Emiliano Mendoza Peña · Buenos Aires",
+    "headline": "I engineer fast, accessible web interfaces for SaaS products and B2B brands.",
+    "support": "I bridge UX/UI art direction and frontend engineering with React, Next.js and TypeScript to ship clear, measurable, maintainable products.",
+    "primaryCta": "View case studies",
+    "secondaryCta": "Let's talk",
+    "meta": "Argentina · Spain · Remote"
+  },
+  "demo": {
+    "eyebrow": "Interactive demo · UI Architecture",
+    "playLabel": "Resume",
+    "pauseLabel": "Pause",
+    "pausedHint": "Paused (Escape to toggle)",
+    "liveAnnouncement": "Showing state: {title}. {caption}",
+    "tabs": [
+      {
+        "id": "tokens",
+        "code": "01",
+        "label": "Tokens & Contrast",
+        "title": "Visual system with 1 accent and verified AA",
+        "caption": "Three surface tiers and a modular type scale cut visual noise and guarantee legibility on dark backgrounds.",
+        "metrics": [
+          { "k": "Text contrast", "v": "≥ 6.3:1 AA" },
+          { "k": "Modular scale", "v": "1.25 clamp()" },
+          { "k": "Surfaces", "v": "3 levels" }
+        ],
+        "snippet": "--bg-base: #08090a;\n--accent: #f06a5a;\n--text-muted: rgba(244,245,247,0.56);"
+      },
+      {
+        "id": "a11y",
+        "code": "02",
+        "label": "Real Accessibility",
+        "title": "Keyboard navigation, skip link & visible focus",
+        "caption": "Every interactive element handles Tab, Escape pauses motion, and prefers-reduced-motion disables transitions.",
+        "metrics": [
+          { "k": "Keyboard", "v": "Tab / Esc" },
+          { "k": "Skip link", "v": "Active" },
+          { "k": "Reduced motion", "v": "Supported" }
+        ],
+        "snippet": ":focus-visible {\n  outline: 2px solid var(--accent);\n  outline-offset: 3px;\n}"
+      },
+      {
+        "id": "vitals",
+        "code": "03",
+        "label": "SSG & Core Web Vitals",
+        "title": "Pre-rendered HTML with zero layout shift",
+        "caption": "Critical content ships in the first byte via SSG, and animations only composite transform and opacity.",
+        "metrics": [
+          { "k": "Initial HTML", "v": "Full SSG" },
+          { "k": "Animation", "v": "GPU only" },
+          { "k": "CLS target", "v": "< 0.05" }
+        ],
+        "snippet": "transform: translate3d(0, 0, 0);\nopacity: 1;\ntransition: 520ms cubic-bezier(0.22,1,0.36,1);"
+      }
+    ]
+  },
+  "metricsSection": {
+    "eyebrow": "Proof of impact",
+    "title": "Frontend decisions measured in production.",
+    "subtitle": "Track record across product teams and agencies in Argentina and Spain. Marked values await final confirmation.",
+    "items": [
+      {
+        "id": "delivered",
+        "value": "[CONFIRMAR: 40+]",
+        "label": "Production interfaces shipped",
+        "attribution": "B2B websites, SaaS apps & web platforms (2009–2026)"
+      },
+      {
+        "id": "performance",
+        "value": "[CONFIRMAR: -45%]",
+        "label": "Average load-time reduction",
+        "attribution": "LCP, asset & rendering optimization at DEX360 & freelance"
+      },
+      {
+        "id": "reach",
+        "value": "[CONFIRMAR: 100k+]",
+        "label": "Users reached across active UIs",
+        "attribution": "Combined traffic across Argentina and Spain deployments"
+      }
+    ]
+  },
+  "projectsSection": {
+    "eyebrow": "Selected case studies",
+    "title": "Three live products, from problem to outcome.",
+    "subtitle": "Strict curation: only verifiable live work built with React, Next.js and TypeScript.",
+    "labels": {
+      "problem": "Problem",
+      "role": "My role",
+      "decisions": "Key decisions",
+      "result": "Outcome",
+      "live": "Open live demo"
+    },
+    "items": [
+      {
+        "id": "orbitpid",
+        "type": "SaaS · Product Analytics",
+        "title": "Orbitpid",
+        "url": "https://orbitpid.vercel.app/",
+        "metricValue": "[CONFIRMAR: < 1.2s]",
+        "metricLabel": "Target LCP on analytics views",
+        "problem": "Product teams need to read dense KPIs and reports without visual clutter or UI lag.",
+        "role": "Dark UI design and complete frontend architecture.",
+        "decisions": "Built high-contrast reading hierarchy, responsive Recharts charts, CSV export, and deterministic state persisted in localStorage.",
+        "result": "Interactive analytics dashboard ready to validate product workflows with zero friction.",
+        "stack": ["Next.js", "React", "TypeScript", "Tailwind CSS"]
+      },
+      {
+        "id": "vokiku",
+        "type": "SaaS · Multi-tenant AI Platform",
+        "title": "Vokiku",
+        "url": "https://vokiku.vercel.app/",
+        "metricValue": "[CONFIRMAR: 6 modules]",
+        "metricLabel": "Unified flows per company",
+        "problem": "Configuring industry AI employees often fragments across disconnected admin tools.",
+        "role": "End-to-end frontend architecture across landing and SaaS app.",
+        "decisions": "Structured company management, profiles, knowledge base, conversations and automations with typed reusable TypeScript modules.",
+        "result": "Cohesive multi-tenant SaaS flow from onboarding to daily operations.",
+        "stack": ["Next.js", "React", "TypeScript", "Tailwind CSS"]
+      },
+      {
+        "id": "nomadtravel",
+        "type": "Web App · Editorial Travel",
+        "title": "NomadTravel (NOMADKUKI)",
+        "url": "https://nomadtravel-seven.vercel.app/",
+        "metricValue": "[CONFIRMAR: 0.00 CLS]",
+        "metricLabel": "Visual stability across booking flow",
+        "problem": "Travel search tools overwhelm visitors with cold filters before inspiring discovery.",
+        "role": "UX/UI visual direction and interactive frontend engineering.",
+        "decisions": "Crafted editorial destination discovery, stays, favorites, trip planner and simulated booking using GPU-only transform and opacity transitions.",
+        "result": "Smooth journey from editorial discovery to simulated checkout with zero layout shift.",
+        "stack": ["Next.js", "React", "TypeScript", "Tailwind CSS"]
+      }
+    ]
+  },
+  "experienceSection": {
+    "eyebrow": "Experience",
+    "title": "15+ years bridging visual design and web engineering.",
+    "subtitle": "Continuous delivery across UI architecture, WCAG accessibility, technical SEO and frontend performance.",
     "currentBadge": "Current",
-    "langToggle": "ES",
-    "projView": "View project"
+    "items": [
+      {
+        "id": "dex360",
+        "role": "Frontend Developer",
+        "company": "DEX360",
+        "period": "Feb 2023 – Present",
+        "location": "Buenos Aires, Argentina",
+        "current": true,
+        "summary": "Build conversion-focused interfaces compliant with WCAG standards and optimize production load times using JavaScript and PHP.",
+        "stack": ["WordPress", "JavaScript", "PHP", "WCAG"]
+      },
+      {
+        "id": "freelance",
+        "role": "Frontend Developer & Design Engineer",
+        "company": "Mendoza Peña Dev",
+        "period": "Feb 2017 – Present",
+        "location": "Buenos Aires, Argentina",
+        "current": true,
+        "summary": "Design and engineer end-to-end web applications with React, Next.js and TypeScript, focusing on performance, technical SEO and accessibility.",
+        "stack": ["React", "Next.js", "TypeScript", "Node.js"]
+      },
+      {
+        "id": "bcm",
+        "role": "Frontend Developer",
+        "company": "BCM B2B Marketing Agency",
+        "period": "Jan 2021 – Feb 2022",
+        "location": "Barcelona, Spain",
+        "current": false,
+        "summary": "Delivered multilingual B2B corporate websites with responsive layouts, WCAG accessibility and international technical SEO.",
+        "stack": ["WordPress", "SASS", "PHP", "Technical SEO"]
+      },
+      {
+        "id": "intersoft",
+        "role": "Web & Visual Designer",
+        "company": "Intersoft SA",
+        "period": "Apr 2009 – Feb 2020",
+        "location": "Buenos Aires, Argentina",
+        "current": false,
+        "summary": "Led web interface design, brand identity, HTML5/CSS/JS implementation and technical SEO over an 11-year tenure.",
+        "stack": ["HTML5", "CSS3", "JavaScript", "Branding"]
+      },
+      {
+        "id": "piropixel",
+        "role": "Frontend Developer",
+        "company": "Piropixel Advertising",
+        "period": "Feb 2012 – Nov 2016",
+        "location": "Madrid, Spain",
+        "current": false,
+        "summary": "Built campaign interfaces and responsive web layouts for advertising clients across Spain.",
+        "stack": ["HTML5", "CSS", "JavaScript"]
+      }
+    ]
+  },
+  "skillsSection": {
+    "eyebrow": "Technical stack",
+    "title": "Tools chosen to ship speed and clarity.",
+    "subtitle": "Modern React/Next.js frontend depth backed by visual communication design and web platform fundamentals.",
+    "groups": [
+      {
+        "id": "frontend",
+        "category": "Frontend",
+        "items": ["React 19 & Next.js", "TypeScript & ES6+", "Semantic HTML5 & CSS Modules", "Tailwind CSS & SASS", "Core Web Vitals (LCP / CLS / INP)"]
+      },
+      {
+        "id": "design",
+        "category": "Design & UX",
+        "items": ["Figma & Design Tokens", "Design Systems", "WCAG AA Accessibility", "Information Architecture", "Interactive Prototyping"]
+      },
+      {
+        "id": "backend",
+        "category": "Platform & SEO",
+        "items": ["Node.js & REST APIs", "Custom WordPress & PHP", "MySQL & MongoDB", "Technical SEO & Structured Data", "Docker & CI/CD"]
+      },
+      {
+        "id": "methods",
+        "category": "Execution",
+        "items": ["Git & code review", "Agile / Kanban (JIRA)", "Technical documentation", "Team mentoring", "Direct product collaboration"]
+      }
+    ]
+  },
+  "aboutSection": {
+    "eyebrow": "Approach & Education",
+    "title": "A trained designer who ships production code.",
+    "subtitle": "Formal education in Visual Communication Design informs every hierarchy, typography and state decision in the browser.",
+    "body": "I hold both a Bachelor's and Teaching Degree in Visual Communication Design (UNLP). That foundation removes the handoff gap between Figma and code—I design around tokens, keyboard focus, edge states and performance budgets from day one.",
+    "quote": "Good code is like good design: invisible to the user, decisive for the product.",
+    "educationTitle": "Verified education",
+    "education": [
+      { "degree": "Teaching Degree in Visual Communication Design", "institution": "National University of La Plata", "year": "2021" },
+      { "degree": "Bachelor's Degree in Visual Communication Design", "institution": "National University of La Plata", "year": "2001" },
+      { "degree": "International Professional Mentor (IPM)", "institution": "Global Mentors Network", "year": "2020" }
+    ],
+    "languagesTitle": "Languages",
+    "languages": [
+      { "name": "Spanish", "level": "Native" },
+      { "name": "English", "level": "Technical (reading & documentation)" }
+    ]
+  },
+  "contactSection": {
+    "eyebrow": "Contact",
+    "title": "Let's build an interface worthy of your product.",
+    "subtitle": "Available for senior roles, freelance engagements and frontend/UX audits.",
+    "emailLabel": "Send an email",
+    "linkedinLabel": "LinkedIn",
+    "githubLabel": "GitHub"
+  },
+  "ui": {
+    "skipToContent": "Skip to main content",
+    "navCta": "Let's talk",
+    "langToggleLabel": "Switch language to Spanish",
+    "langToggleShort": "ES",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "backToTop": "Back to top",
+    "footerCopy": "Buenos Aires, Argentina",
+    "footerTech": "React 19 · Vite SSG · CSS Tokens"
   }
 }

@@ -1,37 +1,102 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Emiliano Mendoza Peña — Frontend Developer. React, Next.js, UX/UI. 15+ years of experience. Buenos Aires, Argentina." />
-    <meta name="keywords" content="frontend developer, react, next.js, vue, ux ui, figma, wordpress, buenos aires, argentina, freelance" />
+    <meta name="theme-color" content="#08090a" />
+
+    <title>Emiliano Mendoza Peña · Design Engineer &amp; Frontend Developer</title>
+    <meta
+      name="description"
+      content="Diseño y construyo interfaces web rápidas, accesibles y escalables con React, Next.js y TypeScript para productos SaaS y marcas B2B."
+    />
     <meta name="author" content="Emiliano Mendoza Peña" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://empdev.netlify.app/" />
 
     <!-- Open Graph -->
-    <meta property="og:type"        content="website" />
-    <meta property="og:url"         content="https://emilianomp.dev" />
-    <meta property="og:title"       content="Emiliano Mendoza Peña · Frontend Developer" />
-    <meta property="og:description" content="15+ years building high-performance web interfaces. React, Next.js, UX/UI." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://empdev.netlify.app/" />
+    <meta property="og:locale" content="es_AR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:title" content="Emiliano Mendoza Peña · Design Engineer &amp; Frontend Developer" />
+    <meta
+      property="og:description"
+      content="Diseño y construyo interfaces web rápidas, accesibles y escalables con React, Next.js y TypeScript para productos SaaS y marcas B2B."
+    />
+    <meta property="og:image" content="https://empdev.netlify.app/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Emiliano Mendoza Peña — Design Engineer &amp; Frontend Developer (React, Next.js, TypeScript)"
+    />
 
     <!-- Twitter -->
-    <meta name="twitter:card"        content="summary_large_image" />
-    <meta name="twitter:title"       content="Emiliano Mendoza Peña · Frontend Developer" />
-    <meta name="twitter:description" content="15+ years building high-performance web interfaces." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Emiliano Mendoza Peña · Design Engineer &amp; Frontend Developer" />
+    <meta
+      name="twitter:description"
+      content="Interfaces web rápidas y accesibles con React, Next.js y TypeScript para productos SaaS y marcas B2B."
+    />
+    <meta name="twitter:image" content="https://empdev.netlify.app/og-image.png" />
 
+    <!-- Favicon Set -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 
-    <!-- Fonts -->
+    <!-- Typography (2 variable families, latin subset, swap + preload) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Space+Grotesk:wght@300;400;500&family=Space+Mono:wght@400;700&display=swap"
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    />
+    <link
       rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
     />
 
-    <title>Emiliano Mendoza Peña · Frontend Developer</title>
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Emiliano Mendoza Peña",
+        "url": "https://empdev.netlify.app/",
+        "image": "https://empdev.netlify.app/og-image.png",
+        "jobTitle": "Frontend Developer & Design Engineer",
+        "email": "mailto:developer2030emp@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Buenos Aires",
+          "addressCountry": "AR"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Universidad Nacional de La Plata"
+        },
+        "knowsAbout": [
+          "React",
+          "Next.js",
+          "TypeScript",
+          "UX/UI Design",
+          "Design Systems",
+          "Web Accessibility (WCAG)",
+          "Core Web Vitals"
+        ],
+        "sameAs": [
+          "https://linkedin.com/in/emilianomp",
+          "https://github.com/emilianomp"
+        ]
+      }
+    </script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><!--app-html--></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

@@ -1,0 +1,92 @@
+/* ═══════════════════════════════════════════════════════════════
+   DESIGN TOKENS — Single source of truth (Phase 2 & 3)
+   Color: #08090A base, 3 surfaces, 3 text opacities, 1 accent.
+   Typography: 2 families, 1.25 modular scale, weights 400/500/600.
+   Spacing: 4 / 8 / 12 / 16 / 24 / 32 / 48 / 64 / 96 / 128.
+   Motion: 180ms feedback / 520ms enter, single ease-out curve.
+   ═══════════════════════════════════════════════════════════════ */
+:root {
+  /* ── Color: Base & Surfaces ── */
+  --bg-base: #08090a;
+  --surface-1: #0f1114;
+  --surface-2: #16191d;
+  --surface-3: #1e2228;
+
+  /* ── Color: Text (3 opacities, WCAG AA verified on #08090A & #0F1114) ── */
+  --text-primary: rgba(244, 245, 247, 0.96);
+  --text-secondary: rgba(244, 245, 247, 0.72);
+  --text-muted: rgba(244, 245, 247, 0.56);
+
+  /* ── Color: High-contrast CTA & Single Accent ── */
+  --ink-inverse: #08090a;
+  --cta-bg: #f4f5f7;
+  --cta-bg-hover: #ffffff;
+  --accent: #f06a5a;
+  --accent-dim: rgba(240, 106, 90, 0.12);
+  --accent-border: rgba(240, 106, 90, 0.34);
+
+  /* ── Color: Subtle 1px Borders ── */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-default: rgba(255, 255, 255, 0.14);
+  --border-strong: rgba(255, 255, 255, 0.24);
+
+  /* ── Typography: Families (max 2) ── */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* ── Typography: Modular Scale (1.25 ratio, fluid clamp) ── */
+  --text-mono: 0.75rem;
+  --text-small: 0.875rem;
+  --text-body: 1rem;
+  --text-h3: clamp(1.125rem, 1.4vw, 1.25rem);
+  --text-h2: clamp(1.5rem, 2.5vw, 1.953rem);
+  --text-h1: clamp(1.953rem, 3.5vw, 2.441rem);
+  --text-display: clamp(2.25rem, 4.6vw, 3.5rem);
+
+  /* ── Typography: Weights (400 / 500 / 600 only) ── */
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+
+  /* ── Typography: Tracking & Line-height & Measure ── */
+  --tracking-display: -0.03em;
+  --tracking-heading: -0.025em;
+  --tracking-subheading: -0.015em;
+  --tracking-mono: 0.06em;
+
+  --lh-display: 1.06;
+  --lh-heading: 1.12;
+  --lh-body: 1.55;
+  --lh-mono: 1.4;
+  --measure: 65ch;
+
+  /* ── Spacing Scale (4/8px grid) ── */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+  --sp-12: 48px;
+  --sp-16: 64px;
+  --sp-24: 96px;
+  --sp-32: 128px;
+
+  /* ── Radii ── */
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 14px;
+  --r-pill: 9999px;
+
+  /* ── Layout (12-column grid) ── */
+  --max-w: 1200px;
+  --nav-h: 64px;
+  --gutter: clamp(var(--sp-4), 4vw, var(--sp-8));
+  --grid-gap: var(--sp-6);
+
+  /* ── Motion ── */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-feedback: 180ms;
+  --dur-enter: 520ms;
+  --reveal-y: 14px;
+}

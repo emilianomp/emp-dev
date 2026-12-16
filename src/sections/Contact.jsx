@@ -1,57 +1,54 @@
-import { motion } from 'motion/react'
 import { useLang } from '@/hooks/useLang.jsx'
-import RevealBox from '@/components/RevealBox'
-import SectionLabel from '@/components/SectionLabel'
-import AnimatedTitle from '@/components/AnimatedTitle'
+import SectionHeader from '@/components/SectionHeader'
+import Reveal from '@/components/Reveal'
 import s from './Contact.module.css'
 
 export default function Contact() {
   const { content } = useLang()
-  const { person, ui } = content
-
-  const links = [
-    { id: 'email',    label: ui?.contactEmail || 'Send email', icon: '✉', variant: 'primary',   href: `mailto:${person.email}`, external: false },
-    { id: 'linkedin', label: ui?.contactLI    || 'LinkedIn',   icon: 'in', variant: 'secondary', href: person.linkedin, external: true },
-    { id: 'github',   label: ui?.contactGH    || 'GitHub',     icon: '⌥', variant: 'secondary', href: person.github,   external: true },
-  ]
+  const { person, contactSection } = content
 
   return (
-    <section id="contact" className={s.section} aria-label={ui?.contactLabel}>
-      <div className={s.inner}>
-        <RevealBox>
-          <SectionLabel light centered>{ui?.contactLabel || 'Contact'}</SectionLabel>
-        </RevealBox>
+    <section
+      id="contact"
+      className={['section-pad', s.section].join(' ')}
+      aria-label={contactSection.eyebrow}
+    >
+      <div className="section-inner">
+        <div className={s.inner}>
+          <SectionHeader
+            eyebrow={contactSection.eyebrow}
+            title={contactSection.title}
+            subtitle={contactSection.subtitle}
+            align="center"
+          />
 
-        <AnimatedTitle
-          as="h2"
-          lines={[ui?.contactTitle1 || "Let's work", ui?.contactTitle2 || 'together.']}
-          light
-          className={s.heading}
-        />
+          <Reveal className={s.actions}>
+            <a href={`mailto:${person.email}`} className={s.primaryBtn}>
+              <span>{contactSection.emailLabel}</span>
+              <span aria-hidden="true">→</span>
+            </a>
 
-        <RevealBox delay={0.15}>
-          <p className={s.desc}>{ui?.contactDesc}</p>
-        </RevealBox>
+            <a
+              href={person.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={s.secondaryBtn}
+            >
+              {contactSection.linkedinLabel} ↗
+            </a>
 
-        <RevealBox delay={0.25}>
-          <div className={s.linkRow}>
-            {links.map(({ id, label, icon, variant, href, external }) => (
-              <a key={id} href={href} className={[s.btn, s[variant]].join(' ')}
-                {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
-              >
-                <span className={s.btnIcon} aria-hidden="true">{icon}</span>
-                {label}
-              </a>
-            ))}
-          </div>
-        </RevealBox>
+            <a
+              href={person.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={s.secondaryBtn}
+            >
+              {contactSection.githubLabel} ↗
+            </a>
+          </Reveal>
 
-        <div className={s.gridBg} aria-hidden="true" />
-        <motion.div className={s.orb}
-          animate={{ x: [0, 40, -30, 0], y: [0, -30, 20, 0] }}
-          transition={{ duration: 10, repeat: Infinity, ease: 'easeInOut' }}
-          aria-hidden="true"
-        />
+          <p className={s.emailMeta}>{person.email}</p>
+        </div>
       </div>
     </section>
   )
