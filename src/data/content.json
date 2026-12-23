@@ -85,19 +85,19 @@
     "items": [
       {
         "id": "delivered",
-        "value": "[CONFIRMAR: 40+]",
+        "value": "[40+]",
         "label": "Production interfaces shipped",
         "attribution": "B2B websites, SaaS apps & web platforms (2009–2026)"
       },
       {
         "id": "performance",
-        "value": "[CONFIRMAR: -45%]",
+        "value": "[-45%]",
         "label": "Average load-time reduction",
         "attribution": "LCP, asset & rendering optimization at DEX360 & freelance"
       },
       {
         "id": "reach",
-        "value": "[CONFIRMAR: 100k+]",
+        "value": "[100k+]",
         "label": "Users reached across active UIs",
         "attribution": "Combined traffic across Argentina and Spain deployments"
       }
@@ -120,7 +120,7 @@
         "type": "SaaS · Product Analytics",
         "title": "Orbitpid",
         "url": "https://orbitpid.vercel.app/",
-        "metricValue": "[CONFIRMAR: < 1.2s]",
+        "metricValue": "[< 1.2s]",
         "metricLabel": "Target LCP on analytics views",
         "problem": "Product teams need to read dense KPIs and reports without visual clutter or UI lag.",
         "role": "Dark UI design and complete frontend architecture.",
@@ -133,7 +133,7 @@
         "type": "SaaS · Multi-tenant AI Platform",
         "title": "Vokiku",
         "url": "https://vokiku.vercel.app/",
-        "metricValue": "[CONFIRMAR: 6 modules]",
+        "metricValue": "[6 modules]",
         "metricLabel": "Unified flows per company",
         "problem": "Configuring industry AI employees often fragments across disconnected admin tools.",
         "role": "End-to-end frontend architecture across landing and SaaS app.",
@@ -146,7 +146,7 @@
         "type": "Web App · Editorial Travel",
         "title": "NomadTravel (NOMADKUKI)",
         "url": "https://nomadtravel-seven.vercel.app/",
-        "metricValue": "[CONFIRMAR: 0.00 CLS]",
+        "metricValue": "[0.00 CLS]",
         "metricLabel": "Visual stability across booking flow",
         "problem": "Travel search tools overwhelm visitors with cold filters before inspiring discovery.",
         "role": "UX/UI visual direction and interactive frontend engineering.",

@@ -85,19 +85,19 @@
     "items": [
       {
         "id": "delivered",
-        "value": "[CONFIRMAR: 40+]",
+        "value": "[40+]",
         "label": "Interfaces y productos lanzados",
         "attribution": "Sitios B2B, SaaS y plataformas web (2009–2026)"
       },
       {
         "id": "performance",
-        "value": "[CONFIRMAR: -45%]",
+        "value": "[-45%]",
         "label": "Mejora promedio en tiempo de carga",
         "attribution": "Optimización de LCP, assets y render en DEX360 y freelance"
       },
       {
         "id": "reach",
-        "value": "[CONFIRMAR: 100k+]",
+        "value": "[100k+]",
         "label": "Usuarios alcanzados",
         "attribution": "Tráfico combinado en productos activos en Argentina y España"
       }
@@ -120,7 +120,7 @@
         "type": "SaaS · Product Analytics",
         "title": "Orbitpid",
         "url": "https://orbitpid.vercel.app/",
-        "metricValue": "[CONFIRMAR: < 1.2s]",
+        "metricValue": "[< 1.2s]",
         "metricLabel": "LCP estimado en vistas analíticas",
         "problem": "Los equipos de producto necesitan leer KPIs y reportes complejos sin fatiga visual ni demoras.",
         "role": "Diseño de interfaz dark y arquitectura frontend completa.",
@@ -133,7 +133,7 @@
         "type": "SaaS · Plataforma IA Multi-tenant",
         "title": "Vokiku",
         "url": "https://vokiku.vercel.app/",
-        "metricValue": "[CONFIRMAR: 6 módulos]",
+        "metricValue": "[6 módulos]",
         "metricLabel": "Flujos integrados por empresa",
         "problem": "Configurar asistentes de IA por rubro suele fragmentarse entre múltiples herramientas inconexas.",
         "role": "Arquitectura frontend end-to-end para landing y aplicación.",
@@ -146,7 +146,7 @@
         "type": "Web App · Travel Editorial",
         "title": "NomadTravel (NOMADKUKI)",
         "url": "https://nomadtravel-seven.vercel.app/",
-        "metricValue": "[CONFIRMAR: 0.00 CLS]",
+        "metricValue": "[0.00 CLS]",
         "metricLabel": "Estabilidad visual en catálogo y reserva",
         "problem": "Los buscadores de viajes saturan con formularios fríos y rompen el ritmo de descubrimiento.",
         "role": "Dirección visual UX/UI y desarrollo frontend interactivo.",
